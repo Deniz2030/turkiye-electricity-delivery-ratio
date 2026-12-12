@@ -1,0 +1,101 @@
+{
+ "year": 2030,
+ "EP_TWh": 452.7,
+ "cases": {
+  "Gross production +10%": {
+   "dR_LR": -0.008342677067381232,
+   "dR_ANN": -0.005039215087890625,
+   "dLoss_TWh_ANN": 2.2812526702880858,
+   "dLoss_TWh_LR": 3.7767299084034835
+  },
+  "Population +10%": {
+   "dR_LR": -0.006078912527044511,
+   "dR_ANN": 0.0033733248710632324,
+   "dLoss_TWh_ANN": -1.5271041691303253,
+   "dLoss_TWh_LR": 2.75192370099305
+  },
+  "GDP +10%": {
+   "dR_LR": 0.011807827683294136,
+   "dR_ANN": 0.005036354064941406,
+   "dLoss_TWh_ANN": -2.2799574851989743,
+   "dLoss_TWh_LR": -5.345403592227256
+  },
+  "Imports +10%": {
+   "dR_LR": -0.014500080699178963,
+   "dR_ANN": -0.0035445094108581543,
+   "dLoss_TWh_ANN": 1.6045994102954864,
+   "dLoss_TWh_LR": 6.564186532518317
+  },
+  "Exports +10%": {
+   "dR_LR": 0.03945683331682781,
+   "dR_ANN": -0.0001322627067565918,
+   "dLoss_TWh_ANN": 0.0598753273487091,
+   "dLoss_TWh_LR": -17.862108442527948
+  },
+  "Coal generation +10% (others less)": {
+   "dR_LR": 0.0016426368011035475,
+   "dR_ANN": 0.0011758804321289062,
+   "dLoss_TWh_ANN": -0.5323210716247558,
+   "dLoss_TWh_LR": -0.743621679859576
+  },
+  "Natural gas generation +10% (others less)": {
+   "dR_LR": -4.911639055582562e-06,
+   "dR_ANN": -0.0025246739387512207,
+   "dLoss_TWh_ANN": 1.1429198920726775,
+   "dLoss_TWh_LR": 0.0022234990004622256
+  },
+  "Hydro generation +10% (others less)": {
+   "dR_LR": 0.0032417426365054514,
+   "dR_ANN": -0.0006815791130065918,
+   "dLoss_TWh_ANN": 0.3085508644580841,
+   "dLoss_TWh_LR": -1.4675368915460179
+  },
+  "Wind, solar and other renewables generation +10% (others less)": {
+   "dR_LR": -0.005385918028546377,
+   "dR_ANN": 0.0023151636123657227,
+   "dLoss_TWh_ANN": -1.0480745673179626,
+   "dLoss_TWh_LR": 2.4382050915229447
+  }
+ },
+ "plan": {
+  "R LR": 0.9679307185489822,
+  "R ANN": 0.8800997734069824,
+  "R ANN sd": 0.008746663108468056
+ },
+ "corr_level": {
+  "Gross production": -0.14483382127640101,
+  "Population": -0.34223416340913454,
+  "GDP": -0.05400989787805642,
+  "Imports": -0.027797678751373827,
+  "Exports": 0.018540769123177384,
+  "Coal share": -0.08794209957543929,
+  "Natural gas share": -0.599620138815424,
+  "Hydro share": 0.3222022661146745,
+  "Wind, solar and other renewables share": 0.2868681044030024,
+  "Liquid fuels share": 0.5877726189205141
+ },
+ "corr_diff": {
+  "Gross production": -0.021830508755295304,
+  "Population": -0.17635600239372334,
+  "GDP": 0.2016744887675501,
+  "Imports": 0.19904116600164914,
+  "Exports": 0.15520250217837253,
+  "Coal share": -0.26336639994596106,
+  "Natural gas share": -0.18331346599156612,
+  "Hydro share": 0.23674905089300172,
+  "Wind, solar and other renewables share": 0.2592355533293346,
+  "Liquid fuels share": 0.045080330595127005
+ },
+ "corr_level_1980": {
+  "Gross production": 0.004741823774428177,
+  "Population": -0.17447051330989902,
+  "GDP": 0.09768657108230337,
+  "Imports": 0.10622232636257344,
+  "Exports": 0.155768120112319,
+  "Coal share": 0.04201502828760136,
+  "Natural gas share": -0.5171844630758418,
+  "Hydro share": 0.23020753978533795,
+  "Wind, solar and other renewables share": 0.3658992034922082,
+  "Liquid fuels share": 0.49575081838515056
+ }
+}

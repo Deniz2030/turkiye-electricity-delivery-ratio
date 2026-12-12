@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the article in 'preferred-citation'."
+title: "Ratio of net electricity consumption to gross production in Türkiye: data, code and trained models (1975–2035)"
+type: software
+license: MIT
+authors:
+  - family-names: "Deniz"
+    given-names: "Coskun"
+    affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+    orcid: "https://orcid.org/0000-0001-8383-3195"
+  - family-names: "Quliyev"
+    given-names: "Seymur"
+    affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+    orcid: "https://orcid.org/0000-0002-2146-5486"
+keywords:
+  - "electricity consumption"
+  - "electricity production"
+  - "network losses"
+  - "Türkiye"
+  - "ARIMA"
+  - "neural network"
+preferred-citation:
+  type: article
+  title: "Network losses and the coherence of electricity supply and demand forecasts in the Turkish power system to 2035"
+  authors:
+      - family-names: "Deniz"
+        given-names: "Coskun"
+        affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+        orcid: "https://orcid.org/0000-0001-8383-3195"
+      - family-names: "Quliyev"
+        given-names: "Seymur"
+        affiliation: "Aydın Adnan Menderes University, Department of Electrical and Electronics Engineering"
+        orcid: "https://orcid.org/0000-0002-2146-5486"
+  year: 2026
+  notes: "Manuscript under review; the full reference will be added on publication."

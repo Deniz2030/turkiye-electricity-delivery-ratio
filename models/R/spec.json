@@ -1,0 +1,31 @@
+{
+ "inputs": [
+  "Gross Production (MWh)",
+  "Population",
+  "EGNaturalGasRatio",
+  "EGHydroelectricEnergyRatio",
+  "EGCoalRatio",
+  "EGPetrolRatio",
+  "EGRenewableRatio",
+  "GDP",
+  "Import",
+  "Export"
+ ],
+ "target": "R",
+ "train_years": [
+  1975,
+  2022
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51
+ ]
+}

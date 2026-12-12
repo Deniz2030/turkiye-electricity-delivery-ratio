@@ -1,0 +1,5 @@
+year,gross_production_GWh,net_consumption_GWh,imports_GWh,exports_GWh,transmission_loss_GWh,distribution_loss_GWh,source
+2022,328379.3,286576.3,6438.8,3713.0,5417.1,23650.0,TEDAS 2025 Sector Report Table 5 (TEIAS data)
+2023,331148.9,289371.7,6094.4,2075.8,5600.9,23993.0,TEDAS 2025 Sector Report Table 5 (TEIAS data)
+2024,354570.2,308673.9,2681.6,3671.9,6024.6,22062.1,TEDAS 2025 Sector Report Table 5 (TEIAS data)
+2025,362992,,,,,,MENR Minister announcement Jan 2026 (gross production); net consumption pending TEIAS final statistics

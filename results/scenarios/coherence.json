@@ -1,0 +1,57 @@
+{
+ "shares_2024": {
+  "own_use": 0.047435740510623825,
+  "transmission_loss": 0.016991275634556994,
+  "distribution_loss": 0.062222093114424164
+ },
+ "implied_2035": {
+  "LR": {
+   "R_2035": 1.0451360986909393,
+   "distribution_loss_pct": -10.956311483612014
+  },
+  "ANN": {
+   "R_2035": 0.88795024,
+   "distribution_loss_pct": 4.762274385481913
+  },
+  "ARIMA": {
+   "R_2035": 0.8555986921125485,
+   "distribution_loss_pct": 7.997429174227067
+  },
+  "Naive": {
+   "R_2035": 0.8726989287894974,
+   "distribution_loss_pct": 6.287405506532173
+  },
+  "Indirect ratio": {
+   "R_2035": 0.8958197874906537,
+   "distribution_loss_pct": 3.975319636416541
+  },
+  "ARIMA 95% low": {
+   "R_2035": 0.7938171863022125,
+   "distribution_loss_pct": 14.175579755260658
+  },
+  "ARIMA 95% high": {
+   "R_2035": 0.9173801979228844,
+   "distribution_loss_pct": 1.819278593193474
+  }
+ },
+ "load_factor": 0.6874979097786581,
+ "loss_load_factor": 0.5371067360986141,
+ "relief_2035": [
+  {
+   "distribution_loss_pct": 5.0,
+   "reduction_points": 1.2222093114424162,
+   "energy_TWh": 6.205156674193146,
+   "average_GW": 0.7083512185151993,
+   "peak_GW_s1": 1.3188276573488074,
+   "peak_GW_s05": 0.6594138286744037
+  },
+  {
+   "distribution_loss_pct": 4.0,
+   "reduction_points": 2.222209311442416,
+   "energy_TWh": 11.282156674193148,
+   "average_GW": 1.2879174285608617,
+   "peak_GW_s1": 2.3978798663295797,
+   "peak_GW_s05": 1.1989399331647899
+  }
+ ]
+}

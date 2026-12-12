@@ -1,0 +1,46 @@
+year,source_item,value,unit,source
+2023,Imported coal,72719.397464719994,GWh,TEIAS Turkiye Elektrik Uretim-Iletim 2023 Istatistikleri; Grafik III.I (file 38)
+2023,Hard coal + asphaltite,5341.6859429999995,GWh,TEIAS 2023 Grafik III.I
+2023,Lignite,41735.30511732,GWh,TEIAS 2023 Grafik III.I
+2023,Natural gas,69452.226688672876,GWh,TEIAS 2023 Grafik III.I
+2023,Liquid fuels,471.4155916780951,GWh,TEIAS 2023 Grafik III.I
+2023,Hydro (dam),44302.170297395998,GWh,TEIAS 2023 Grafik III.I
+2023,Hydro (lake and run-of-river),19700.276752572008,GWh,TEIAS 2023 Grafik III.I
+2023,Wind,34109.048956521998,GWh,TEIAS 2023 Grafik III.I
+2023,Renewables + waste + waste heat,10124.7317547647,GWh,TEIAS 2023 Grafik III.I
+2023,Geothermal,11102.075590049999,GWh,TEIAS 2023 Grafik III.I
+2023,Solar,22090.560983364714,GWh,TEIAS 2023 Grafik III.I
+2024,Imported coal,75363.407977499999,GWh,TEIAS Turkiye Elektrik Uretim-Iletim 2024 Istatistikleri; Grafik III.I (file 38)
+2024,Hard coal + asphaltite,5156.0541620000004,GWh,TEIAS 2024 Grafik III.I
+2024,Lignite,42477.298323000003,GWh,TEIAS 2024 Grafik III.I
+2024,Natural gas,66978.291890170003,GWh,TEIAS 2024 Grafik III.I
+2024,Liquid fuels,255.95834884999999,GWh,TEIAS 2024 Grafik III.I
+2024,Hydro (dam),57149.558110710997,GWh,TEIAS 2024 Grafik III.I
+2024,Hydro (lake and run-of-river),17703.6209126014,GWh,TEIAS 2024 Grafik III.I
+2024,Wind,36826.355667190903,GWh,TEIAS 2024 Grafik III.I
+2024,Renewables + waste + waste heat,10773.706551180001,GWh,TEIAS 2024 Grafik III.I
+2024,Geothermal,11139.947268788999,GWh,TEIAS 2024 Grafik III.I
+2024,Solar,30746.013152918309,GWh,TEIAS 2024 Grafik III.I
+2025,Imported coal,76632.755532809984,GWh,TEIAS Turkiye Elektrik Uretim-Iletim 2025 Istatistikleri; Grafik III.I (file 38)
+2025,Hard coal + asphaltite,5800.341492001,GWh,TEIAS 2025 Grafik III.I
+2025,Lignite,39572.216506360004,GWh,TEIAS 2025 Grafik III.I
+2025,Natural gas,81910.346060481446,GWh,TEIAS 2025 Grafik III.I
+2025,Liquid fuels,412.93623671856,GWh,TEIAS 2025 Grafik III.I
+2025,Hydro (dam),41836.118918697008,GWh,TEIAS 2025 Grafik III.I
+2025,Hydro (lake and run-of-river),15604.742652369698,GWh,TEIAS 2025 Grafik III.I
+2025,Wind,39765.303851935998,GWh,TEIAS 2025 Grafik III.I
+2025,Renewables + waste + waste heat,10582.219129851001,GWh,TEIAS 2025 Grafik III.I
+2025,Geothermal,11282.901373429999,GWh,TEIAS 2025 Grafik III.I
+2025,Solar,43520.439499830005,GWh,TEIAS 2025 Grafik III.I
+2023,GDP,1274162.83448999,million US$ (constant 2015),World Bank WDI NY.GDP.MKTP.KD
+2024,GDP,1316562.17116678,million US$ (constant 2015),World Bank WDI NY.GDP.MKTP.KD
+2025,GDP,1364019.30218326,million US$ (constant 2015),World Bank WDI NY.GDP.MKTP.KD
+2023,Import,361967,million US$ (current),World Bank WDI TM.VAL.MRCH.CD.WT
+2024,Import,344010,million US$ (current),World Bank WDI TM.VAL.MRCH.CD.WT
+2025,Import,365370,million US$ (current),World Bank WDI TM.VAL.MRCH.CD.WT
+2023,Export,255627,million US$ (current),World Bank WDI TX.VAL.MRCH.CD.WT
+2024,Export,261778,million US$ (current),World Bank WDI TX.VAL.MRCH.CD.WT
+2025,Export,273361,million US$ (current),World Bank WDI TX.VAL.MRCH.CD.WT
+2023,Population,85325965,persons,World Bank WDI SP.POP.TOTL
+2024,Population,85518661,persons,World Bank WDI SP.POP.TOTL
+2025,Population,85878556,persons,World Bank WDI SP.POP.TOTL
